@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERNOIR 男性のための恋愛相談サロン（制作見本）</title>
+<meta name="description" content="架空の男性向け恋愛相談サロン「VERNOIR」の相談LPの制作見本です。">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101a2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Noto+Sans+JP:wght@400;700&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+</script>
+<style>
+
+:root{
+  --ink:#101a2b;
+  --ink-2:#18243a;
+  --pearl:#e9ecf0;
+  --paper:#f7f8fa;
+  --gold:#b0925a;
+  --gold-soft:#d6c194;
+  --text:#18202e;
+  --sub:#586274;
+  --on-ink:#eef0f3;
+  --on-ink-sub:#a9b1bf;
+  --line:#d3d8e0;
+  --serif:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --latin:"Cormorant Garamond","Shippori Mincho B1",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--text);font:400 15px/1.9 var(--sans);letter-spacing:.03em;font-feature-settings:"palt"}
+body{word-break:auto-phrase;line-break:strict;text-wrap:pretty;font-variant-numeric:lining-nums}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+ul,ol{list-style:none}
+.nb{display:inline-block;max-width:100%}
+main{overflow-x:clip}
+
+.sample{padding:6px 16px;font-size:12px;line-height:1.6;color:var(--on-ink-sub);background:#0a111d}
+
+
+.fv{position:relative;background:var(--ink);color:var(--on-ink)}
+.fv-photo{position:relative;aspect-ratio:4/5;overflow:hidden}
+.fv-photo img{width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+.fv-photo::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,var(--ink) 0%,rgba(16,26,43,.55) 34%,rgba(16,26,43,0) 62%),linear-gradient(to right,rgba(16,26,43,.5) 0%,rgba(16,26,43,0) 55%)}
+.brand{position:absolute;top:18px;left:18px;z-index:2;font-family:var(--latin);font-size:20px;letter-spacing:.32em;color:var(--gold-soft)}
+.fv-body{position:relative;z-index:1;margin-top:-46vw;padding:0 20px 36px}
+.fv-lead{font-size:13px;letter-spacing:.12em;color:var(--gold-soft)}
+.fv-lead::before{content:"";display:inline-block;width:22px;height:1px;margin-right:10px;vertical-align:middle;background:var(--gold)}
+h1{margin-top:10px;font-family:var(--serif);font-weight:800;line-height:1.3;letter-spacing:.04em}
+h1 .l1{display:block;font-size:6.4vw}
+h1 .l2{display:block;margin-top:.6vw;font-size:11.2vw;letter-spacing:.02em;white-space:nowrap}
+.ch{display:inline-block}
+.motion .ch{animation:chIn 1s cubic-bezier(.2,.6,.2,1) both}
+@keyframes chIn{from{opacity:0;filter:blur(6px);transform:translateY(.15em)}to{opacity:1;filter:none;transform:none}}
+.fv-sub{margin-top:18px;font-size:15px;line-height:1.95;color:var(--on-ink)}
+.marks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;padding:14px 0;border-top:1px solid rgba(176,146,90,.45);border-bottom:1px solid rgba(176,146,90,.45);font-size:13px;color:var(--on-ink)}
+.marks li{display:flex;align-items:center;gap:8px}
+.marks li::before{content:"";width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+.marks b{font-family:var(--latin);font-size:17px;font-weight:600;color:var(--gold-soft);letter-spacing:.04em}
+
+
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-top:22px;padding:16px 20px;overflow:hidden;
+  border-radius:2px;background:var(--gold);color:var(--ink);font:700 17px/1.4 var(--sans);letter-spacing:.06em;text-decoration:none;transition:background .2s}
+.btn:hover{background:#c0a368}
+.btn svg{width:20px;height:20px;flex:none}
+.btn small{font-size:13px;font-weight:700}
+.motion .btn::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:24%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);animation:shine 7s ease-in-out 3.5s infinite}
+@keyframes shine{0%{left:-40%}16%,100%{left:120%}}
+.btn-note{margin-top:10px;font-size:12.5px;line-height:1.8;color:var(--on-ink-sub)}
+
+
+section{padding:76px 20px}
+.wrap{max-width:1040px;margin-inline:auto}
+h2{font-family:var(--serif);font-weight:800;font-size:24px;line-height:1.55;letter-spacing:.05em}
+.lede{margin-top:18px;color:var(--sub)}
+.on-ink{background:var(--ink);color:var(--on-ink)}
+.on-ink .lede{color:var(--on-ink-sub)}
+.on-pearl{background:var(--pearl)}
+.rule{display:block;width:36px;height:1px;margin-bottom:22px;background:var(--gold)}
+.motion .rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+.motion .rv.in{opacity:1;transform:none}
+
+
+.question{padding:96px 24px;text-align:center;background:var(--paper)}
+.question h2{font-size:22px;line-height:1.8}
+.question p{max-width:30em;margin:22px auto 0;color:var(--sub)}
+
+
+.stages{margin-top:34px;counter-reset:st}
+.stages>li{position:relative;padding:22px 0 22px 52px;border-top:1px solid rgba(176,146,90,.35)}
+.stages>li:last-child{border-bottom:1px solid rgba(176,146,90,.35)}
+.stages>li::before{counter-increment:st;content:counter(st);position:absolute;left:0;top:16px;font-family:var(--latin);font-size:40px;line-height:1;color:var(--gold)}
+.stages h3{font-family:var(--serif);font-weight:800;font-size:19px;line-height:1.5}
+.stages dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin-top:10px;font-size:14px}
+.stages dt{color:var(--gold-soft);white-space:nowrap}
+.stages dd{color:var(--on-ink)}
+.stage-note{margin-top:26px;padding:16px 18px;border:1px solid rgba(176,146,90,.45);font-size:13.5px;color:var(--on-ink)}
+.stage-note b{color:var(--gold-soft)}
+
+
+.ways{margin-top:30px;border-top:1px solid var(--line)}
+.ways>li{display:grid;gap:4px;padding:18px 4px;border-bottom:1px solid var(--line)}
+.ways h3{font-family:var(--serif);font-weight:800;font-size:17px}
+.ways p{font-size:14px;color:var(--sub)}
+.ways>li.ours{margin-top:-1px;padding:20px 18px;background:var(--ink);color:var(--on-ink);border-bottom:0}
+.ways>li.ours h3{font-family:var(--latin);font-size:22px;letter-spacing:.24em;color:var(--gold-soft)}
+.ways>li.ours p{color:var(--on-ink)}
+
+
+.promises{margin-top:32px;display:grid;gap:14px}
+.promises>li{padding:22px 20px;background:var(--paper);border-left:2px solid var(--gold)}
+.promises h3{font-family:var(--serif);font-weight:800;font-size:18px;line-height:1.6}
+.promises p{margin-top:8px;font-size:14px;color:var(--sub)}
+
+
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:30px -12px 0}
+.voices>li{min-width:0;display:flex;flex-direction:column;padding:16px 9px 12px;background:var(--ink-2);color:var(--on-ink)}
+.voices b{font-family:var(--serif);font-weight:800;font-size:13px;letter-spacing:0;line-height:1.5;color:var(--gold-soft)}
+.voices p{margin-top:8px;flex:1;font-size:11.5px;line-height:1.75}
+.voices li>span{margin-top:10px;padding-top:8px;border-top:1px solid rgba(176,146,90,.35);font-size:10.5px;line-height:1.6;color:var(--on-ink-sub)}
+.voice-note{margin-top:14px;font-size:12px;color:var(--on-ink-sub)}
+
+
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:30px -12px 0;align-items:end}
+.plan{min-width:0;position:relative;display:flex;flex-direction:column;padding:16px 8px 14px;background:var(--paper);border:1px solid var(--line);text-align:center}
+.plan.pick{padding-top:26px;border:2px solid var(--gold)}
+.plan .tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);padding:2px 9px;background:var(--gold);color:var(--ink);font-size:10.5px;font-weight:700;white-space:nowrap}
+.plan h3{font-family:var(--serif);font-weight:800;font-size:14px;line-height:1.45}
+.plan .who{margin-top:4px;font-size:10.5px;line-height:1.6;color:var(--sub)}
+.plan .yen{margin-top:10px;font-family:var(--latin);font-weight:600;font-size:24px;white-space:nowrap;line-height:1;color:var(--text)}
+.plan .yen small{font-family:var(--sans);font-size:11px;font-weight:700;margin-left:1px}
+.plan .tax{font-size:10px;color:var(--sub)}
+.plan ul{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:10.5px;line-height:1.7;text-align:left}
+.price-note{margin-top:22px;font-size:14px}
+.price-note b{font-family:var(--serif);font-weight:800}
+
+
+.flow{margin-top:30px;counter-reset:fl}
+.flow>li{position:relative;padding:0 0 26px 46px}
+.flow>li::before{counter-increment:fl;content:counter(fl);position:absolute;left:0;top:-2px;width:30px;height:30px;border:1px solid var(--gold);border-radius:50%;
+  font-family:var(--latin);font-size:17px;line-height:28px;text-align:center;color:var(--gold)}
+.flow>li:not(:last-child)::after{content:"";position:absolute;left:15px;top:32px;bottom:2px;width:1px;background:var(--line)}
+.flow h3{font-family:var(--serif);font-weight:800;font-size:17px;line-height:1.5}
+.flow p{margin-top:4px;font-size:14px;color:var(--sub)}
+
+
+.staff{display:grid;gap:26px;margin-top:28px}
+.staff>li{display:grid;grid-template-columns:96px 1fr;column-gap:16px;align-items:start}
+.staff img{width:96px;height:96px;object-fit:cover;border:1px solid var(--gold)}
+.staff .name{font-family:var(--serif);font-weight:800;font-size:19px}
+.staff .name small{margin-left:10px;font-family:var(--sans);font-weight:400;font-size:12px;color:var(--on-ink-sub)}
+.staff .role{font-size:13px;color:var(--gold-soft)}
+.staff p{margin-top:6px;font-size:14px}
+
+
+.qa{margin-top:28px}
+.qa>div{padding:20px 0;border-top:1px solid var(--line)}
+.qa>div:last-child{border-bottom:1px solid var(--line)}
+.qa dt{font-family:var(--serif);font-weight:800;font-size:16px;line-height:1.6}
+.qa dd{margin-top:6px;font-size:14px;color:var(--sub)}
+
+
+.last{text-align:center;padding:96px 20px 104px}
+.last h2{font-size:25px}
+.last .lede{max-width:28em;margin-inline:auto}
+.last .btn{margin-inline:auto}
+.dm-example{max-width:420px;margin:26px auto 0;padding:14px 16px;border:1px dashed rgba(176,146,90,.6);font-size:13.5px;text-align:left;color:var(--on-ink)}
+.dm-example .lbl{display:block;font-size:12px;color:var(--on-ink-sub)}
+.demo{margin-top:14px;font-size:12px;color:var(--on-ink-sub)}
+
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:8px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(16,26,43,.96);
+  border-top:1px solid rgba(176,146,90,.5);transform:translateY(110%);transition:transform .3s ease}
+.dock.show{transform:none}
+.dock .btn{margin:0 auto;padding:12px 16px;font-size:16px}
+
+footer{padding:34px 20px 120px;background:#0a111d;color:var(--on-ink-sub);font-size:12px;line-height:1.9}
+footer .logo{font-family:var(--latin);font-size:18px;letter-spacing:.3em;color:var(--gold-soft)}
+footer dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:14px 0 18px}
+footer dt{white-space:nowrap}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.dock{transition:none}}
+
+@media (min-width:900px){
+  .sample{padding-inline:6vw}
+  .fv{display:grid;grid-template-columns:1fr;min-height:min(56.25vw,calc(100vh - 34px))}
+  .fv-photo{position:absolute;inset:0;aspect-ratio:auto}
+  .fv-photo img{object-position:70% 45%}
+  .fv-photo::after{background:linear-gradient(to right,var(--ink) 0%,rgba(16,26,43,.85) 30%,rgba(16,26,43,0) 62%)}
+  .brand{top:28px;left:6vw;font-size:24px}
+  .fv-body{align-self:center;margin-top:0;padding:120px 0 80px 6vw;max-width:640px}
+  .fv-lead{font-size:14px}
+  h1 .l1{font-size:30px}
+  h1 .l2{font-size:56px;margin-top:4px}
+  .fv-sub{font-size:16px}
+  section{padding:112px 6vw}
+  h2{font-size:32px}
+  .question{padding:128px 6vw}
+  .question h2{font-size:30px}
+  .split{display:grid;grid-template-columns:5fr 7fr;column-gap:6vw;align-items:start}
+  .split .stages,.split .ways,.split .promises,.split .flow,.split .qa{margin-top:0}
+  .stages h3{font-size:21px}
+  .stages dl{font-size:15px}
+  .promises{grid-template-columns:repeat(3,1fr);gap:18px}
+  .voices,.plans{margin-inline:0;gap:18px;max-width:900px}
+  .voices>li{padding:24px 20px 18px}
+  .voices b{font-size:18px}
+  .voices p{font-size:14px}
+  .voices li>span{font-size:12px}
+  .plan{padding:26px 18px 20px}
+  .plan.pick{padding-top:34px}
+  .plan h3{font-size:18px}
+  .plan .who,.plan ul{font-size:13px}
+  .plan .tag{font-size:12px;padding:3px 14px}
+  .plan .yen{font-size:40px}
+  .plan .yen small{font-size:14px}
+  .plan .tax{font-size:12px}
+  .staff{grid-template-columns:1fr 1fr;column-gap:48px;max-width:960px}
+  .staff>li{grid-template-columns:128px 1fr}
+  .staff img{width:128px;height:128px}
+  .last h2{font-size:36px}
+  .dock{display:none}
+  footer{padding:40px 6vw}
+}
+</style>
+</head>
+<body>
+<p class="sample">SAMPLE｜noblab が制作した見本です</p>
+
+<main>
+<div class="fv" id="top">
+  <div class="fv-photo"><img src="img/hero.jpg" width="1600" height="1000" alt="夜のラウンジのカウンターで、スマートフォンを見ながら考えている男性" fetchpriority="high"></div>
+  <p class="brand">VERNOIR</p>
+  <div class="fv-body">
+    <p class="fv-lead"><span class="nb">マッチングアプリで悩む</span><span class="nb">男性のための恋愛相談サロン</span></p>
+    <h1 aria-label="いいねが来ないのは、顔のせいじゃない"><span class="l1">いいねが来ないのは、</span><span class="l2">顔のせいじゃない</span></h1>
+    <script>
+    (function () {
+      if (!document.documentElement.classList.contains('motion')) return;
+      var h1 = document.querySelector('h1');
+      var delay = .25;
+      function split(el, step) {
+        var text = el.textContent;
+        el.textContent = '';
+        Array.from(text).forEach(function (c) {
+          var s = document.createElement('span');
+          s.className = 'ch';
+          s.setAttribute('aria-hidden', 'true');
+          s.textContent = c;
+          s.style.animationDelay = delay.toFixed(2) + 's';
+          el.appendChild(s);
+          delay += step;
+        });
+      }
+      // 前半はさらっと、「顔のせいじゃない」でゆっくり。全体で約2秒
+      split(h1.querySelector('.l1'), .05);
+      delay += .3;
+      split(h1.querySelector('.l2'), .09);
+    })();
+    </script>
+    <p class="fv-sub">写真の選び方、プロフィール文、会話の順番。<br>止まっている所を、相談員と一緒に直します。</p>
+    <ul class="marks" aria-label="VERNOIRの相談について">
+      <li>初回相談 無料</li>
+      <li>オンライン・カメラオフでもOK</li>
+      <li>いちばん高いプランでも<b>98,000</b>円</li>
+    </ul>
+    <a class="btn" href="#last" aria-label="InstagramのDMで相談する（無料）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 2.5 10.5 13.5"/><path d="M21.5 2.5 14.5 21.5l-4-8-8-4 19-7Z"/></svg>DMで相談する<small>（無料）</small></a>
+    <p class="btn-note"><span class="nb">Instagramのダイレクトメッセージで</span><span class="nb">「相談したい」と一言送るだけです。</span><br><span class="nb">土日・祝日も</span><span class="nb">24時間以内にお返事します。</span><br><span class="nb">無料相談で、</span><span class="nb">有料プランをおすすめすることはありません。</span></p>
+  </div>
+</div>
+
+<section class="question" aria-labelledby="q-h">
+  <h2 id="q-h" class="rv">ちゃんとやっているのに、<br><span class="nb">どこで止まっているのか</span><span class="nb">分からない</span></h2>
+  <p class="rv">写真も替えた。<span class="nb">プロフィールも書き直した。</span><br>それでも変わらないのは、<br><span class="nb">止まっている所が、</span><span class="nb">まだ見えていないだけかもしれません。</span></p>
+</section>
+
+<section class="on-ink" aria-labelledby="st-h">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="rule"></span>
+      <h2 id="st-h">止まっている所から、<br>順番に直します</h2>
+      <p class="lede">いいね、マッチ、会ってから。<br><span class="nb">止まる所は、</span><span class="nb">人によって違います。</span><br><span class="nb">だから、</span><span class="nb">あなたが止まっている所から</span><span class="nb">始めます。</span></p>
+    </div>
+    <div class="rv">
+      <ol class="stages">
+        <li>
+          <h3>いいねが来ない</h3>
+          <dl><dt>見る所</dt><dd><span class="nb">1枚目の写真と、</span><span class="nb">プロフィールの最初の3行。</span></dd><dt>一緒に</dt><dd><span class="nb">手持ちの写真から</span><span class="nb">選び直します。</span><br><span class="nb">撮り直すなら、</span><span class="nb">撮る場所と服まで決めます。</span></dd></dl>
+        </li>
+        <li>
+          <h3>マッチしても、会話が続かない</h3>
+          <dl><dt>見る所</dt><dd><span class="nb">最初の1通と、</span><span class="nb">質問の返し方。</span></dd><dt>一緒に</dt><dd><span class="nb">やりとりのスクリーンショットを</span><span class="nb">見ながら、</span><span class="nb">次の1通を</span><span class="nb">あなたの言葉で考えます。</span></dd></dl>
+        </li>
+        <li>
+          <h3>会えても、1回で終わる</h3>
+          <dl><dt>見る所</dt><dd><span class="nb">お店の選び方、</span><span class="nb">当日の話の運び方、</span><span class="nb">次の誘い方。</span></dd><dt>一緒に</dt><dd><span class="nb">会う前に流れを決めます。</span><span class="nb">3か月の伴走では、</span><span class="nb">会ったあとの振り返りも</span><span class="nb">一緒にします。</span></dd></dl>
+        </li>
+      </ol>
+      <p class="stage-note"><b><span class="nb">どこで止まっているか</span><span class="nb">分からなくても大丈夫です。</span></b><br><span class="nb">無料相談で、</span><span class="nb">どこから直すかを一緒に決めます。</span></p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="w-h">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="rule"></span>
+      <h2 id="w-h">ほかの方法と、<br>なにが違うのか</h2>
+      <p class="lede"><span class="nb">どれが正しい、</span><span class="nb">という話ではありません。</span><br><span class="nb">いまのあなたに合うものを</span><span class="nb">選んでください。</span></p>
+    </div>
+    <ul class="ways rv">
+      <li><h3>ひとりで続ける</h3><p>費用はかかりません。<br><span class="nb">ただ、どこで止まっているかを</span><span class="nb">外から見てもらうことはできません。</span></p></li>
+      <li><h3>AIでプロフィールを直す</h3><p>文章はすぐに整います。<br><span class="nb">写真の選び方や、</span><span class="nb">会ってからの会話までは</span><span class="nb">見てもらいにくい方法です。</span></p></li>
+      <li><h3>長期の恋愛コンサル</h3><p><span class="nb">外見から内面まで</span><span class="nb">手厚く見てもらえます。</span><br><span class="nb">そのぶん、</span><span class="nb">数十万円の契約になるものもあります。</span></p></li>
+      <li class="ours"><h3>VERNOIR</h3><p><span class="nb">写真・文・会話を、</span><span class="nb">止まっている所から一緒に直します。</span><br><span class="nb">料金は1回の添削から選べて、</span><span class="nb">続けるかどうかは</span><span class="nb">無料相談のあとで決められます。</span></p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="on-pearl" aria-labelledby="p-h">
+  <div class="wrap">
+    <div class="rv">
+      <span class="rule"></span>
+      <h2 id="p-h">相談する前に、<span class="nb">3つのお約束</span></h2>
+      <p class="lede"><span class="nb">「Instagramの恋愛相談は、</span><span class="nb">高い契約を勧められそうで怖い」。</span><br><span class="nb">そう感じる方のために、</span><span class="nb">先にお約束します。</span></p>
+    </div>
+    <ul class="promises rv">
+      <li><h3>無料相談で、<span class="nb">有料プランを</span><span class="nb">おすすめしません</span></h3><p><span class="nb">続けたいと思ったときだけ、</span><span class="nb">あなたから声をかけてください。</span><br><span class="nb">相談のあとに、</span><span class="nb">こちらから営業のメッセージを</span><span class="nb">送ることもありません。</span></p></li>
+      <li><h3>料金は、<span class="nb">このページの3つだけです</span></h3><p><span class="nb">どのプランも、</span><span class="nb">決まった料金のほかに</span><span class="nb">VERNOIRへお支払いいただくものは</span><span class="nb">ありません。</span><br><span class="nb">写真の撮影代や服代、</span><span class="nb">アプリの利用料など、</span><span class="nb">VERNOIR以外にかかる費用は</span><span class="nb">ご自身のご負担です。</span></p></li>
+      <li><h3>結果ではなく、<span class="nb">「次の一歩」を</span><span class="nb">お約束します</span></h3><p><span class="nb">いいねの数も交際も、</span><span class="nb">相手のあることなので、</span><span class="nb">お約束はできません。</span><br><span class="nb">そのかわり、</span><span class="nb">毎回の相談で</span><span class="nb">「次にやること」を</span><span class="nb">はっきり決めます。</span></p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="on-ink" aria-labelledby="v-h">
+  <div class="wrap">
+    <div class="rv">
+      <span class="rule"></span>
+      <h2 id="v-h">相談した方の声</h2>
+    </div>
+    <ul class="voices rv">
+      <li><b><span class="nb">経験ゼロでも、</span><span class="nb">笑われなかった</span></b><p><span class="nb">付き合った経験が</span><span class="nb">ないことから</span><span class="nb">話しました。</span><span class="nb">最初に直すのは</span><span class="nb">写真から、と</span><span class="nb">決めて</span><span class="nb">もらえました。</span></p><span>29歳・会社員</span></li>
+      <li><b><span class="nb">写真と</span><span class="nb">最初の3行で、</span><span class="nb">変わった</span></b><p><span class="nb">写真を選び直し、</span><span class="nb">自己紹介を</span><span class="nb">書き直しました。</span><span class="nb">同じアプリで、</span><span class="nb">30日間のいいねが</span><span class="nb">4件から19件に。</span></p><span>33歳・メーカー勤務</span></li>
+      <li><b><span class="nb">相談だけで、</span><span class="nb">終われた</span></b><p><span class="nb">高い契約を</span><span class="nb">勧められると</span><span class="nb">思っていました。</span><span class="nb">その日は</span><span class="nb">相談だけで終わり、</span><span class="nb">2週間後に</span><span class="nb">自分から頼みました。</span></p><span>41歳・自営業</span></li>
+    </ul>
+    <p class="voice-note"><span class="nb">モニターとしてご協力いただいた方の声です。</span><span class="nb">個人の感想で、</span><span class="nb">同じ結果を約束するものではありません。</span><span class="nb">いいねの数が</span><span class="nb">変わらなかった方もいます。</span></p>
+  </div>
+</section>
+
+<section class="on-pearl" aria-labelledby="pr-h">
+  <div class="wrap">
+    <div class="rv">
+      <span class="rule"></span>
+      <h2 id="pr-h">料金</h2>
+    </div>
+    <ul class="plans rv">
+      <li class="plan"><h3>プロフィール添削</h3><p class="who"><span class="nb">まず写真と文だけ</span><span class="nb">見てほしい方に</span></p><p class="yen">9,800<small>円</small></p><p class="tax">税込・1回</p><ul><li>写真の選び方</li><li>プロフィール文の添削</li><li><span class="nb">お支払いから</span><span class="nb">3日以内に</span><span class="nb">DMでお届け</span></li></ul></li>
+      <li class="plan pick"><span class="tag">はじめての方に</span><h3>1か月の伴走</h3><p class="who"><span class="nb">止まっている所を</span><span class="nb">一緒に直したい方に</span></p><p class="yen">39,800<small>円</small></p><p class="tax">税込・1か月</p><ul><li><span class="nb">写真と</span><span class="nb">プロフィール文の</span><span class="nb">添削（初回の相談から</span><span class="nb">3日以内にDMでお届け）</span></li><li><span class="nb">オンライン相談</span><span class="nb">2回（1回60分）</span></li><li><span class="nb">DMでの相談は</span><span class="nb">期間中いつでも</span></li></ul></li>
+      <li class="plan"><h3>3か月の伴走</h3><p class="who"><span class="nb">会ってからまで</span><span class="nb">見てほしい方に</span></p><p class="yen">98,000<small>円</small></p><p class="tax">税込・3か月</p><ul><li><span class="nb">1か月の伴走の</span><span class="nb">内容に加えて</span></li><li><span class="nb">オンライン相談は</span><span class="nb">合計6回（1回60分）</span></li><li><span class="nb">会ったあとの振り返り</span><span class="nb">（オンライン相談の中で）</span></li></ul></li>
+    </ul>
+    <p class="price-note rv"><span class="nb">いちばん高いプランでも98,000円で、</span><span class="nb">分割の長期契約はありません。</span><span class="nb">期間が終わっても</span><span class="nb">自動では続きません。</span><br><b><span class="nb">無料相談のあとで、</span><span class="nb">ゆっくり決めてください。</span></b></p>
+  </div>
+</section>
+
+<section aria-labelledby="f-h">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="rule"></span>
+      <h2 id="f-h">相談までの流れ</h2>
+      <p class="lede"><span class="nb">相談はすべてオンラインです。</span><span class="nb">お住まいの地域は問いません。</span></p>
+    </div>
+    <ol class="flow rv">
+      <li><h3>DMで「相談したい」と一言</h3><p><span class="nb">Instagramのダイレクトメッセージで</span><span class="nb">VERNOIRに送ってください。</span><span class="nb">今の状況は</span><span class="nb">書かなくても大丈夫です。</span></p></li>
+      <li><h3>24時間以内にお返事します</h3><p><span class="nb">土日・祝日も同じです。</span><span class="nb">相談の日時をいくつかお送りしますので、</span><span class="nb">ご都合のよい時間を</span><span class="nb">選んでください。</span></p></li>
+      <li><h3>オンラインで無料相談（30分）</h3><p><span class="nb">ビデオ通話かDMのやりとりで、</span><span class="nb">どこで止まっているかを</span><span class="nb">一緒に見ます。</span><span class="nb">カメラはオフでも</span><span class="nb">大丈夫です。</span></p></li>
+      <li><h3>続けたいときだけ、プランを選ぶ</h3><p><span class="nb">その場で決める必要はありません。</span><span class="nb">相談だけで終わっても、</span><span class="nb">もちろん大丈夫です。</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="on-ink" aria-labelledby="s-h">
+  <div class="wrap">
+    <div>
+      <div class="rv">
+        <span class="rule"></span>
+        <h2 id="s-h">相談に乗る人</h2>
+        <p class="lede"><span class="nb">VERNOIRは、</span><span class="nb">代表の久世 遼が</span><span class="nb">運営しています。</span><br><span class="nb">相談員の名前と、</span><span class="nb">得意な所を</span><span class="nb">お伝えしておきます。</span></p>
+      </div>
+      <ul class="staff rv">
+        <li><img src="img/staff-1.jpg" width="600" height="600" alt="代表・相談員の久世 遼" loading="lazy"><div><p class="name">久世 遼<small>くぜ りょう</small></p><p class="role">代表・相談員／写真とプロフィール</p><p><span class="nb">「いいねが来ない」の相談を</span><span class="nb">いちばん多く受けています。</span><br><span class="nb">写真は、顔より</span><span class="nb">光と背景で</span><span class="nb">印象が変わります。</span></p></div></li>
+        <li><img src="img/staff-2.jpg" width="600" height="600" alt="相談員の槙野 紗英" loading="lazy"><div><p class="name">槙野 紗英<small>まきの さえ</small></p><p class="role">相談員／会話と、会ってからの流れ</p><p><span class="nb">女性の側から見て、</span><span class="nb">その1通がどう受け取られるかを</span><span class="nb">お伝えします。</span><br><span class="nb">言い方を変えるだけで、</span><span class="nb">続く会話もあります。</span></p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="qa-h">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="rule"></span>
+      <h2 id="qa-h">相談する前に、<br>気になること</h2>
+    </div>
+    <dl class="qa rv">
+      <div><dt><span class="nb">顔に自信がありません。</span><span class="nb">それでも変わりますか？</span></dt><dd><span class="nb">顔そのものは変えられませんが、</span><span class="nb">写真の選び方や撮り方、</span><span class="nb">服と髪の整え方で</span><span class="nb">印象は変わります。</span><span class="nb">外見の相談もできます。</span></dd></div>
+      <div><dt><span class="nb">付き合った経験がなくても、</span><span class="nb">相談していいですか？</span></dt><dd><span class="nb">大丈夫です。</span><span class="nb">経験がないことを</span><span class="nb">責めたり、笑ったりすることは</span><span class="nb">ありません。</span><span class="nb">いまの状況を聞いたうえで、</span><span class="nb">最初の一歩から</span><span class="nb">一緒に決めます。</span></dd></div>
+      <div><dt><span class="nb">アプリの画面や写真を</span><span class="nb">見せるのが不安です</span></dt><dd><span class="nb">見せていただくのは、</span><span class="nb">手持ちの写真と、</span><span class="nb">やりとりのスクリーンショットです。</span><span class="nb">スクリーンショットは、</span><span class="nb">お相手の名前と写真を隠してから</span><span class="nb">送ってください。</span><span class="nb">お預かりした画像は、</span><span class="nb">無料相談だけの方は相談の日に、</span><span class="nb">プロフィール添削の方は添削をお届けした日に、</span><span class="nb">伴走の方は期間が終わった日</span><span class="nb">（途中でやめた場合はやめた日）に</span><span class="nb">削除します。</span></dd></div>
+      <div><dt><span class="nb">アプリのアカウントを</span><span class="nb">渡す必要はありますか？</span></dt><dd><span class="nb">ありません。</span><span class="nb">ログインや、</span><span class="nb">代わりのメッセージ送信はしません。</span><span class="nb">アプリの利用規約に沿って、</span><span class="nb">添削と助言だけを行います。</span></dd></div>
+      <div><dt><span class="nb">40代でも</span><span class="nb">相談できますか？</span></dt><dd><span class="nb">はい。</span><span class="nb">20代から40代の方まで、</span><span class="nb">相談に来られています。</span></dd></div>
+      <div><dt><span class="nb">プランは途中で</span><span class="nb">やめられますか？</span></dt><dd><span class="nb">DMで一言お伝えいただければ、</span><span class="nb">いつでもやめられます。</span><span class="nb">まだ受けていない</span><span class="nb">オンライン相談1回につき、</span><span class="nb">1か月の伴走は15,000円、</span><span class="nb">3か月の伴走は14,700円を</span><span class="nb">お返しします</span><span class="nb">（写真とプロフィール文の添削・DMでの相談の分は含みません）。</span></dd></div>
+      <div><dt><span class="nb">相談した内容が、</span><span class="nb">外に知られることは</span><span class="nb">ありませんか？</span></dt><dd><span class="nb">相談の内容や</span><span class="nb">お預かりした画像を、</span><span class="nb">ご本人の許可なく</span><span class="nb">Instagramの投稿や広告に</span><span class="nb">使うことはありません。</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="on-ink last" id="last" aria-labelledby="l-h">
+  <span class="rule" style="margin-inline:auto"></span>
+  <h2 id="l-h" class="rv">その恋、<span class="nb">ひとりで抱えなくていい</span></h2>
+  <p class="lede rv"><span class="nb">送るのは「相談したい」の</span><span class="nb">一言だけです。</span><br><span class="nb">24時間以内に</span><span class="nb">お返事します。</span></p>
+  <a class="btn" id="last-btn" href="#last" aria-label="InstagramのDMで相談する（無料）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 2.5 10.5 13.5"/><path d="M21.5 2.5 14.5 21.5l-4-8-8-4 19-7Z"/></svg>DMで相談する<small>（無料）</small></a>
+  <p class="dm-example"><span class="lbl">状況も書いておきたい方は、たとえば</span>相談したいです。<br><span class="nb">マッチングアプリを</span><span class="nb">3か月使っていて、</span><span class="nb">マッチしても</span><span class="nb">会話が続きません。</span></p>
+  <p class="demo">制作見本のため、ボタンに移動先はありません。</p>
+</section>
+</main>
+
+<div class="dock" aria-hidden="true"><a class="btn" href="#last" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21.5 2.5 10.5 13.5"/><path d="M21.5 2.5 14.5 21.5l-4-8-8-4 19-7Z"/></svg>DMで相談する<small>（無料）</small></a></div>
+
+<footer>
+  <p class="logo">VERNOIR</p>
+  <dl aria-label="特定商取引法に基づく表記">
+    <dt>運営</dt><dd><span class="nb">VERNOIR</span></dd>
+    <dt>代表</dt><dd><span class="nb">久世 遼</span></dd>
+    <dt>所在地</dt><dd><span class="nb">東京都〇〇区〇〇 1-2-3</span></dd>
+    <dt>電話</dt><dd><span class="nb">03-0000-0000（受付 平日10時〜18時）</span></dd>
+    <dt>料金</dt><dd><span class="nb">各プランに記載（税込）</span><span class="nb">／無料相談は0円</span></dd>
+    <dt>お支払い</dt><dd><span class="nb">銀行振込またはクレジットカード（プランは初回の相談の前日まで、</span><span class="nb">プロフィール添削は</span><span class="nb">お申し込みの日から3日以内）</span></dd>
+    <dt>始まる時期</dt><dd><span class="nb">プランはお支払いのあとの初回の相談の日から、</span><span class="nb">プロフィール添削はお支払いから3日以内にお届け</span></dd>
+    <dt>更新</dt><dd><span class="nb">期間が終わると自動で終了</span></dd>
+    <dt>使い残し</dt><dd><span class="nb">期間の最終日から</span><span class="nb">14日以内のお申し出で、</span><span class="nb">受けていないオンライン相談1回につき、</span><span class="nb">途中でやめた場合と同じ額をお返し</span></dd>
+    <dt>キャンセル</dt><dd><span class="nb">初回の相談の前日までは全額をお返し</span></dd>
+    <dt>途中でやめた場合</dt><dd><span class="nb">初回の相談の当日から、</span><span class="nb">まだ受けていない</span><span class="nb">オンライン相談1回につき、</span><span class="nb">1か月の伴走は15,000円、</span><span class="nb">3か月の伴走は14,700円をお返し（写真とプロフィール文の添削・DMでの相談の分は含みません）</span></dd>
+    <dt>プロフィール添削</dt><dd><span class="nb">添削をお送りするまでは全額をお返し</span></dd>
+    <dt>お返しの方法</dt><dd><span class="nb">お申し出から7日以内に、</span><span class="nb">お支払いと同じ方法で</span></dd>
+  </dl>
+  <p>制作見本です。サロン名・代表者・相談員・住所・電話番号・料金・数値・人物・お客様の声はすべて架空です。</p>
+  <p>画像は画像生成AIで作成したイメージです。</p>
+  <p>制作：noblab（ノブラボ）</p>
+</footer>
+
+<script>
+(function () {
+  var els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {rootMargin: '0px 0px -6% 0px'});
+  els.forEach(function (e) { io.observe(e); });
+
+  // 固定ボタン：FVと最後のボタンが画面にある間は隠す
+  var dock = document.querySelector('.dock');
+  var seen = new Set();
+  var io2 = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+    dock.classList.toggle('show', seen.size === 0);
+  });
+  io2.observe(document.getElementById('top'));
+  io2.observe(document.getElementById('last-btn'));
+})();
+</script>
+</body>
+</html>
